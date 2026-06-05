@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Jicodex Studio</title>
+    <!-- Core Grid Reset -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Clean Icons Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Premium High-End Font Only -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="jicodex-modern-clean">
+
+    <!-- PREMIUM CUSTOM TOAST HUD (Smooth Top Notification) -->
+    <div id="customToastHUD" class="modern-toast-notification">
+        <div class="toast-body">
+            <div class="toast-check-icon">
+                <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="3" fill="none"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div class="toast-text">
+                <span class="toast-main-msg">Successfully Copied</span>
+                <span class="toast-sub-msg" id="copiedTextPreview">Ready for secure transfer.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN APP STRUCTURE -->
+    <div class="app-viewport-wrapper">
+
+        <!-- Minimal Navigation Navbar -->
+        <nav class="studio-navbar-minimal">
+            <div class="container px-4 d-flex justify-content-between align-items-center">
+                <a class="studio-logo" href="index.html">
+                    <svg class="brand-svg-heart" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    jicodex <span class="logo-thin">studio</span>
+                </a>
+                <a href="index.html" class="nav-back-btn">Exit Workspace</a>
+            </div>
+        </nav>
+
+        <!-- MAIN LAYOUT GRID (Direct Access) -->
+        <main class="container main-content-container">
+            <div class="row g-4 justify-content-center">
+                
+                <!-- LEFT AXIS: Payment Nodes Gateways -->
+                <div class="col-xl-5 col-lg-6 col-12">
+                    <div class="modern-panel-card p-4">
+                        <div class="panel-headline-block mb-4">
+                            <h2 class="panel-main-title">Select Support Node</h2>
+                            <p class="panel-sub-title">Click on any secure network icon to reveal account destination details.</p>
+                        </div>
+
+                        <!-- International System Nodes -->
+                        <div class="gateway-group-label">Global Networks</div>
+                        <div class="row g-2 mb-3">
+                            <div class="col-6">
+                                <div class="premium-payment-tile" data-modal-trigger="stripeModal">
+                                    <div class="tile-icon-avatar stripe-color"><i class="fa-solid fa-credit-card"></i></div>
+                                    <span class="tile-title-text">Credit Card</span>
+                                    <span class="tile-action-badge">Reveal Node</span>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="premium-payment-tile" data-modal-trigger="paypalModal">
+                                    <div class="tile-icon-avatar paypal-color"><i class="fa-brands fa-paypal"></i></div>
+                                    <span class="tile-title-text">PayPal Vault</span>
+                                    <span class="tile-action-badge">Reveal Node</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Crypto System Node -->
+                        <div class="row g-2 mb-4">
+                            <div class="col-12">
+                                <div class="premium-payment-tile flex-row justify-content-start px-3 py-2.5" data-modal-trigger="cryptoModal">
+                                    <div class="tile-icon-avatar crypto-color me-3"><i class="fa-brands fa-bitcoin"></i></div>
+                                    <div class="text-start">
+                                        <span class="tile-title-text d-block">Crypto Assets (USDT TRC20)</span>
+                                        <span class="tile-meta-desc">Direct blockchain transaction hash</span>
+                                    </div>
+                                    <span class="tile-action-badge ms-auto">Reveal</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Local Mobile Financial Services (MFS) -->
+                        <div class="gateway-group-label">Local MFS Routers</div>
+                        <div class="row g-2">
+                            <div class="col-4">
+                                <div class="premium-payment-tile py-3" data-modal-trigger="bkashModal">
+                                    <div class="mfs-avatar-logo bkash-bg">bK</div>
+                                    <span class="tile-title-text mt-1">bKash</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="premium-payment-tile py-3" data-modal-trigger="nagadModal">
+                                    <div class="mfs-avatar-logo nagad-bg">Ng</div>
+                                    <span class="tile-title-text mt-1">Nagad</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="premium-payment-tile py-3" data-modal-trigger="rocketModal">
+                                    <div class="mfs-avatar-logo rocket-bg">Rk</div>
+                                    <span class="tile-title-text mt-1">Rocket</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT AXIS: Interactive Submission Form -->
+                <div class="col-xl-5 col-lg-6 col-12">
+                    <div class="modern-panel-card p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="panel-headline-block mb-4">
+                                <h2 class="panel-main-title">Contribution Memo</h2>
+                                <p class="panel-sub-title">Verify your transaction data or send an inspiring note to the studio creators.</p>
+                            </div>
+                            
+                            <form id="donationFeedbackForm" onsubmit="event.preventDefault(); document.getElementById('successFeedbackAlert').style.display='block';">
+                                <div class="row g-3">
+                                    <div class="col-sm-6 col-12">
+                                        <label class="modern-field-label">Name</label>
+                                        <input type="text" class="form-control modern-field-input" placeholder="Your name or alias" required>
+                                    </div>
+                                    <div class="col-sm-6 col-12">
+                                        <label class="modern-field-label">Email Node</label>
+                                        <input type="email" class="form-control modern-field-input" placeholder="name@domain.com">
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="modern-field-label">Message Notes</label>
+                                        <textarea class="form-control modern-field-input" rows="3" placeholder="Share your suggestions or transaction details..." required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="modern-field-label">Attach Transaction Screenshot</label>
+                                        <input type="file" class="form-control modern-file-input" accept="image/*">
+                                    </div>
+                                    <div class="col-12 mt-3">
+                                        <button type="submit" class="btn-submit-modern">Submit Verification Memo</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        <div id="successFeedbackAlert" class="modern-success-banner mt-3 text-center" style="display: none;">
+                            Data safely dispatched to Jicodex database pool. Thank you!
+                        </div>
+                    </div>
+                </div>
+
+            </div> <!-- Layout Grid Row End -->
+        </main>
+
+        <!-- Clean Minimal Footer -->
+        <footer class="modern-footer text-center border-top py-4 mt-auto">
+            <div class="container text-muted small">
+                &copy; 2026 Jicodex Studio. Powered entirely by individual global contributors.
+            </div>
+        </footer>
+
+    </div>
+
+
+    <!-- =========================================================
+       NATIVE CUSTOM POPUPS (CSP SECURE & STATIC MODAL BACKDROP REALIZED)
+    ========================================================= -->
+
+    <!-- Popup 1: Bank Details -->
+    <div class="custom-popup-overlay-shield" id="stripeModal">
+        <div class="custom-popup-window-box">
+            <div class="popup-window-header">
+                <span class="popup-header-title">Bank Destination routing</span>
+                <button class="popup-close-cross-btn" data-close-modal>&times;</button>
+            </div>
+            <div class="popup-window-body">
+                <div class="popup-data-row mb-3">
+                    <span class="popup-data-label">Bank Entity Name</span>
+                    <div class="popup-data-value-box">
+                        <span id="txtBankName" class="popup-target-value">Silicon Valley Digital Bank, Corp</span>
+                        <button class="btn-instant-copy-tool" data-copy-target="txtBankName"><i class="fa-regular fa-copy"></i></button>
+                    </div>
+                </div>
+                <div class="popup-data-row mb-4">
+                    <span class="popup-data-label">IBAN Account Number</span>
+                    <div class="popup-data-value-box">
+                        <span id="txtBankAcc" class="popup-target-value highlight-accent-text">US84930129483019284</span>
+                        <button class="btn-instant-copy-tool" data-copy-target="txtBankAcc"><i class="fa-regular fa-copy"></i></button>
+                    </div>
+                </div>
+                <button class="btn-popup-dismiss-footer" data-close-modal>Dismiss View</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup 2: PayPal -->
+    <div class="custom-popup-overlay-shield" id="paypalModal">
+        <div class="custom-popup-window-box">
+            <div class="popup-window-header">
+                <span class="popup-header-title">PayPal Secure Gateway</span>
+                <button class="popup-close-cross-btn" data-close-modal>&times;</button>
+            </div>
+            <div class="popup-window-body">
+                <div class="popup-data-row mb-4">
+                    <span class="popup-data-label">Merchant Merchant Account Email</span>
+                    <div class="popup-data-value-box">
+                        <span id="txtPaypalEmail" class="popup-target-value">billing@jicodex.com</span>
+                        <button class="btn-instant-copy-tool" data-copy-target="txtPaypalEmail"><i class="fa-regular fa-copy"></i></button>
+                    </div>
+                </div>
+                <button class="btn-popup-dismiss-footer" data-close-modal>Dismiss View</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup 3: Crypto -->
+    <div class="custom-popup-overlay-shield" id="cryptoModal">
+        <div class="custom-popup-window-box">
+            <div class="popup-window-header">
+                <span class="popup-header-title">Crypto Assets Address</span>
+                <button class="popup-close-cross-btn" data-close-modal>&times;</button>
+            </div>
+            <div class="popup-window-body">
+                <div class="popup-data-row mb-4">
+                    <span class="popup-data-label">USDT Network String (TRC-20)</span>
+                    <div class="popup-data-value-box">
+                        <span id="txtCryptoHash" class="popup-target-value highlight-accent-text text-truncate pe-2">TX9a8s7d6f5g4h3j2k1l0p9o8i7u6y5t4r</span>
+                        <button class="btn-instant-copy-tool" data-copy-target="txtCryptoHash"><i class="fa-regular fa-copy"></i></button>
+                    </div>
+                </div>
+                <button class="btn-popup-dismiss-footer" data-close-modal>Dismiss View</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup 4: bKash -->
+    <div class="custom-popup-overlay-shield" id="bkashModal">
+        <div class="custom-popup-window-box popup-window-box-sm">
+            <div class="popup-window-header">
+                <span class="popup-header-title">bKash Router</span>
+                <button class="popup-close-cross-btn" data-close-modal>&times;</button>
+            </div>
+            <div class="popup-window-body text-center">
+                <div class="mfs-avatar-logo bkash-bg mx-auto mb-3" style="width:50px; height:50px; font-size:1.3rem;">bK</div>
+                <span class="popup-data-label d-block mb-2">Send Money Account (Personal)</span>
+                <div class="popup-data-value-box text-start mb-4">
+                    <span id="txtBkashNum" class="popup-target-value font-bold">01700000000</span>
+                    <button class="btn-instant-copy-tool" data-copy-target="txtBkashNum"><i class="fa-regular fa-copy"></i></button>
+                </div>
+                <button class="btn-popup-dismiss-footer" data-close-modal>Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup 5: Nagad -->
+    <div class="custom-popup-overlay-shield" id="nagadModal">
+        <div class="custom-popup-window-box popup-window-box-sm">
+            <div class="popup-window-header">
+                <span class="popup-header-title">Nagad Router</span>
+                <button class="popup-close-cross-btn" data-close-modal>&times;</button>
+            </div>
+            <div class="popup-window-body text-center">
+                <div class="mfs-avatar-logo nagad-bg mx-auto mb-3" style="width:50px; height:50px; font-size:1.3rem;">Ng</div>
+                <span class="popup-data-label d-block mb-2">Send Money Account (Personal)</span>
+                <div class="popup-data-value-box text-start mb-4">
+                    <span id="txtNagadNum" class="popup-target-value font-bold">01800000000</span>
+                    <button class="btn-instant-copy-tool" data-copy-target="txtNagadNum"><i class="fa-regular fa-copy"></i></button>
+                </div>
+                <button class="btn-popup-dismiss-footer" data-close-modal>Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup 6: Rocket -->
+    <div class="custom-popup-overlay-shield" id="rocketModal">
+        <div class="custom-popup-window-box popup-window-box-sm">
+            <div class="popup-window-header">
+                <span class="popup-header-title">Rocket Node</span>
+                <button class="popup-close-cross-btn" data-close-modal>&times;</button>
+            </div>
+            <div class="popup-window-body text-center">
+                <div class="mfs-avatar-logo rocket-bg mx-auto mb-3" style="width:50px; height:50px; font-size:1.3rem;">Rk</div>
+                <span class="popup-data-label d-block mb-2">Send Money Account (Personal)</span>
+                <div class="popup-data-value-box text-start mb-4">
+                    <span id="txtRocketNum" class="popup-target-value font-bold">01900000000-1</span>
+                    <button class="btn-instant-copy-tool" data-copy-target="txtRocketNum"><i class="fa-regular fa-copy"></i></button>
+                </div>
+                <button class="btn-popup-dismiss-footer" data-close-modal>Close</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- CORE SCRIPT CONSOLE: CSP-COMPLIANT INTERACTIVITY -->
+    <script>
+        // Open Modal Handlers
+        document.querySelectorAll('[data-modal-trigger]').forEach(tile => {
+            tile.addEventListener('click', function() {
+                const modalId = this.getAttribute('data-modal-trigger');
+                const modal = document.getElementById(modalId);
+                if (modal) modal.classList.add('active-shield-reveal');
+            });
+        });
+
+        // Close Modal Handlers (Explicit triggers only)
+        document.querySelectorAll('[data-close-modal]').forEach(closeBtn => {
+            closeBtn.addEventListener('click', function() {
+                const openOverlay = this.closest('.custom-popup-overlay-shield');
+                if (openOverlay) openOverlay.classList.remove('active-shield-reveal');
+            });
+        });
+
+        // Async Clipboard Writing Pipeline with Custom Toast System
+        document.querySelectorAll('.btn-instant-copy-tool').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const targetElementId = this.getAttribute('data-copy-target');
+                const plainStringText = document.getElementById(targetElementId).innerText;
+                
+                navigator.clipboard.writeText(plainStringText).then(() => {
+                    renderModernToastHUDPanel(plainStringText);
+                }).catch(err => console.error('Ecosystem layout blocking copy writes:', err));
+            });
+        });
+
+        function renderModernToastHUDPanel(copiedString) {
+            const toastElement = document.getElementById('customToastHUD');
+            const labelPreview = document.getElementById('copiedTextPreview');
+            
+            labelPreview.innerText = copiedString.length > 30 ? copiedString.slice(0, 29) + "..." : copiedString;
+            
+            toastElement.classList.add('visible-toast-active');
+            
+            setTimeout(() => {
+                toastElement.classList.remove('visible-toast-active');
+            }, 3000); // Dynamic slide exit after 3 seconds log limits
+        }
+    </script>
+</body>
+</html>
